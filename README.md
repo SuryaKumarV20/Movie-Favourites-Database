@@ -68,3 +68,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+screenshot:"
+<img width="1407" height="918" alt="Screenshot 2025-08-26 005917" src="https://github.com/user-attachments/assets/f501db54-5931-465c-8a69-b31446e3b249" />
+"
